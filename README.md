@@ -164,13 +164,13 @@ En esta sección se trabajan los datasets por separado.
 ### 🔹 4. Reporte de Calidad
 Para cada uno de los dataset.
 ### 🔹 5. Filtros, limpieza y transformación
-- Estadísticas en Educacion por Municipio
-  - Limpieza
+- 5.1. Estadísticas en Educacion por Municipio
+  - 5.1.1. Limpieza
   -   Eliminacion de variables
   -   Tipo y coherencia de los datos
-  - Transformacion
-- Respuestas Saber 11 Bogotá y Chocó Calendario A
-  - Filtros
+  - 5.1.2. Transformacion
+- 5.2. Respuestas Saber 11 Bogotá y Chocó Calendario A
+  - 5.2.1. Filtros
   - Transformacion
   - Limpieza
 ### 🔹 6. Respuestas preguntas de Negocio.
